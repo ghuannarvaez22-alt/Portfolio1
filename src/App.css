@@ -1,0 +1,246 @@
+
+body {
+  margin: 0;
+  font-family: 'Inter', sans-serif;
+  background-color: rgb(27, 27, 27);
+}
+
+
+/* Navbar */
+
+.p2{  
+  font-size: 40px;
+  margin-left: 210px ;
+  color: rgb(218, 213, 213);
+  font-weight: bold;
+  background: linear-gradient(90deg, #aaa, #5f5e5e);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  -webkit-box-reflect: below 0px linear-gradient(transparent, rgba(0,0,0,0.9));
+ 
+}
+
+.nav-links {
+  height: 50px;
+  background-color: rgb(49, 49, 49);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 1px;
+}
+
+.nav-links ul {
+  list-style: none;
+  display: flex;
+  gap: 40px;
+  margin-right: 90px;
+}
+
+.nav-links li a {
+  color:  rgb(218, 213, 213);
+  text-decoration: none;
+  font-size: 15px;
+  padding: 10px 15px;
+}
+
+.nav-links li a:hover {
+color:  rgb(218, 213, 213);
+background-color:rgb(77, 77, 77);
+border-radius: 70px;
+}
+
+
+
+
+
+
+
+/* Homepage */
+
+.pics {
+  display: flex;           
+  flex-wrap: wrap;        
+  justify-content: center;           
+  margin-top: 30px;
+  margin-left: 600px;
+  filter: grayscale(45%) brightness(75%);
+  
+}
+
+.pics img {
+  width: 300px;     
+  height: 300px;    
+  object-fit: cover; 
+  border-radius: 50%;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s;
+}
+
+.pics img:hover {
+  transform: scale(1.10); 
+}
+
+.container {
+  display: flex;
+  align-items: flex-start;  
+}
+
+.text-box {
+  flex: 1;
+  margin-left: 350px;
+  position: relative;
+  top: 240px;  
+  color: rgb(218, 213, 213);
+  -webkit-box-reflect: below 0px linear-gradient(transparent, rgba(0,0,0,0.2));
+
+  opacity: 0;
+  animation: fadeIn 2s ease-in forwards;
+}
+
+@keyframes fadeIn {
+  to {
+    opacity: 2;
+  }
+}
+
+.text-box2 {
+  flex: 1;
+  margin-left: 410px;
+  position: relative;
+  top: 240px;  
+  color: rgb(218, 213, 213);
+  font-style: italic;
+
+  opacity: 0;
+  animation: fadeIn 2s ease-in forwards;
+
+}
+
+@keyframes fadeIn {
+  to {
+    opacity: 2;
+  }
+}
+
+
+.text-box3 {
+  flex: 1;
+  margin-left: 440px;
+  position: relative;
+  top: 240px;  
+  color: rgb(218, 213, 213);
+  font-style: italic;
+  opacity: 0;
+  animation: fadeIn 2s ease-in forwards;
+   
+}
+
+@keyframes fadeIn {
+  to {
+    opacity: 2;
+  }
+}
+
+
+
+
+
+
+
+/* About Us */
+
+.Aboutus{
+  text-align: center;
+   font-size: 40px;
+   margin-top: 170px;
+   color:  rgb(218, 213, 213);
+
+}
+
+.p1{
+  margin-top: 50px;
+  text-align: center;
+  font-size: 17px;
+  color:  rgb(218, 213, 213);
+  line-height: 1.6;
+  
+}
+
+/* Skills */
+.text1 {
+color:  rgb(218, 213, 213);
+text-align: center;
+margin-top: 140px;
+
+
+}
+
+.pics1 {
+  display: flex;           
+  flex-wrap: wrap;        
+  justify-content: center; 
+  gap: 90px;               
+  margin-top: 70px;
+}
+
+.pics1 img {
+  width: 150px;     
+  height: 150px;    
+  object-fit: cover; 
+  border-radius: 50%;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s;
+  filter: brightness(85%);
+
+}
+
+.pics1 img:hover {
+  transform: scale(1.10); 
+}
+
+.text5 {
+  color: rgb(218, 213, 213);
+  margin-left: 50px;
+}
+
+
+
+
+
+
+
+
+/* Projects */
+
+
+.Skills {
+  display: flex;           
+  flex-wrap: wrap;        
+  justify-content: center; 
+  gap: 90px;               
+  margin-top: 100px;
+}
+
+.Skills img {
+  width: 500px;     
+  height: 290px;    
+  object-fit: cover; 
+  border-radius: 20px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s;
+  filter: brightness(85%);
+
+}
+
+.Skills img:hover {
+  transform: scale(1.10); 
+}
+
+.text5 {
+  color: rgb(218, 213, 213);
+  margin-left: 50px;
+}
+
+
+
+
